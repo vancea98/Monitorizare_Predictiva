@@ -1,0 +1,33 @@
+# Date brute CWRU (fisiere mari, se descarca cu download_cwru.py)
+data/raw/*.mat
+data/raw/catalog.txt
+
+# Date procesate generate (se regenereaza cu pipeline-ul)
+data/processed/
+
+# Modele antrenate (se regenereaza cu ml_train.py)
+models/*.pkl
+models/*.tflite
+models/*.json
+
+# Node.js (folosit doar pentru generare docx)
+outputs/node_modules/
+outputs/package.json
+outputs/package-lock.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Figuri generate (optionale - le poti include daca vrei)
+# outputs/figures/
+
+# Archive-uri generate
+outputs/*.zip
+
+# OS
+.DS_Store
+Thumbs.db
